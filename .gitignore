@@ -1,0 +1,14 @@
+# Dataset (too large for GitHub, download from UCI)
+household_power_consumption.txt
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
